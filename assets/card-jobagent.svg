@@ -1,50 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 330" width="560" height="330" role="img" aria-label="Job Application Agent: takes a queue of job URLs, tailors the resume, detects the ATS platform and fills and submits the form.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 270" width="580" height="270" role="img" aria-label="Job Application Agent: Takes a queue of job URLs, tailors the resume, detects the ATS and fills the form end to end.">
+  
   <defs>
-    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#8B5CF6"/><stop offset="1" stop-color="#22D3EE"/>
-    </linearGradient>
-    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#8B5CF6" stop-opacity=".9"/>
-      <stop offset=".5" stop-color="#232938"/>
-      <stop offset="1" stop-color="#22D3EE" stop-opacity=".9"/>
-    </linearGradient>
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="3" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    <filter id="paper" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.30  0 0 0 0.06 0"/>
+      <feComposite in2="SourceGraphic" operator="in"/>
     </filter>
-    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r="1" fill="#1C2130"/>
-    </pattern>
-    <radialGradient id="cg" cx="1" cy="0" r="0.9"><stop offset="0" stop-color="#8B5CF6" stop-opacity=".16"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
-    <style>@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+    <filter id="brush" x="-5%" y="-40%" width="110%" height="180%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04 0.15" numOctaves="3" seed="11" result="t"/>
+      <feDisplacementMap in="SourceGraphic" in2="t" scale="6" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
   </defs>
-  <rect x="1" y="1" width="558" height="328" rx="18" fill="#0B0D12"/>
-  <rect x="1" y="1" width="558" height="328" rx="18" fill="url(#cg)"/>
-  <rect x="1" y="1" width="558" height="328" rx="18" fill="none" stroke="#232938"/>
-  <rect x="28" y="0" width="90" height="3" rx="1.5" fill="url(#brand)"/>
-  <text x="28" y="62" style="font:750 29px 'Inter','Segoe UI',-apple-system,Helvetica,Arial,sans-serif;fill:#E6EAF2;letter-spacing:-.5px">Job Application Agent</text>
-  <g transform="translate(416 38)"><rect width="116" height="30" rx="15" fill="none" stroke="url(#brand)"/><text x="58" y="20" text-anchor="middle" style="font:600 13.5px 'JetBrains Mono','SFMono-Regular',ui-monospace,Menlo,Consolas,monospace;fill:#22D3EE">automation</text></g>
-  <text x="28" y="98" style="font:400 17px 'Inter','Segoe UI',-apple-system,Helvetica,Arial,sans-serif;fill:#B4BCCB">Tailors the resume and cover letter, opens a real</text><text x="28" y="123" style="font:400 17px 'Inter','Segoe UI',-apple-system,Helvetica,Arial,sans-serif;fill:#B4BCCB">browser, detects the ATS and fills the form.</text>
-  <line x1="56" y1="196" x2="504" y2="196" stroke="#232938" stroke-width="3" stroke-linecap="round"/><line x1="56" y1="196" x2="56" y2="196" stroke="url(#brand)" stroke-width="3" stroke-linecap="round"><animate attributeName="x2" values="56;504;504" keyTimes="0;.7;1" dur="5s" repeatCount="indefinite"/></line>
-  <circle cx="56" cy="196" r="11" fill="#11141C" stroke="#232938" stroke-width="2"/>
-  <circle cx="56" cy="196" r="11" fill="#34D399" opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.000;0.001;1" dur="5s" repeatCount="indefinite"/></circle>
-  <path d="M51.5 196 l3 3.5 l6 -7" fill="none" stroke="#0B0D12" stroke-width="2.2" stroke-linecap="round"/>
-  <text x="56" y="232" text-anchor="middle" style="font:500 13.5px 'JetBrains Mono','SFMono-Regular',ui-monospace,Menlo,Consolas,monospace;fill:#C9D1E0">Queue</text>
-  <circle cx="168" cy="196" r="11" fill="#11141C" stroke="#232938" stroke-width="2"/>
-  <circle cx="168" cy="196" r="11" fill="#34D399" opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.174;0.176;1" dur="5s" repeatCount="indefinite"/></circle>
-  <path d="M163.5 196 l3 3.5 l6 -7" fill="none" stroke="#0B0D12" stroke-width="2.2" stroke-linecap="round"/>
-  <text x="168" y="232" text-anchor="middle" style="font:500 13.5px 'JetBrains Mono','SFMono-Regular',ui-monospace,Menlo,Consolas,monospace;fill:#C9D1E0">Tailor CV</text>
-  <circle cx="280" cy="196" r="11" fill="#11141C" stroke="#232938" stroke-width="2"/>
-  <circle cx="280" cy="196" r="11" fill="#34D399" opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.349;0.351;1" dur="5s" repeatCount="indefinite"/></circle>
-  <path d="M275.5 196 l3 3.5 l6 -7" fill="none" stroke="#0B0D12" stroke-width="2.2" stroke-linecap="round"/>
-  <text x="280" y="232" text-anchor="middle" style="font:500 13.5px 'JetBrains Mono','SFMono-Regular',ui-monospace,Menlo,Consolas,monospace;fill:#C9D1E0">Detect ATS</text>
-  <circle cx="392" cy="196" r="11" fill="#11141C" stroke="#232938" stroke-width="2"/>
-  <circle cx="392" cy="196" r="11" fill="#34D399" opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.524;0.526;1" dur="5s" repeatCount="indefinite"/></circle>
-  <path d="M387.5 196 l3 3.5 l6 -7" fill="none" stroke="#0B0D12" stroke-width="2.2" stroke-linecap="round"/>
-  <text x="392" y="232" text-anchor="middle" style="font:500 13.5px 'JetBrains Mono','SFMono-Regular',ui-monospace,Menlo,Consolas,monospace;fill:#C9D1E0">Fill form</text>
-  <circle cx="504" cy="196" r="11" fill="#11141C" stroke="#232938" stroke-width="2"/>
-  <circle cx="504" cy="196" r="11" fill="#34D399" opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.699;0.701;1" dur="5s" repeatCount="indefinite"/></circle>
-  <path d="M499.5 196 l3 3.5 l6 -7" fill="none" stroke="#0B0D12" stroke-width="2.2" stroke-linecap="round"/>
-  <text x="504" y="232" text-anchor="middle" style="font:500 13.5px 'JetBrains Mono','SFMono-Regular',ui-monospace,Menlo,Consolas,monospace;fill:#C9D1E0">Submit</text><text x="28" y="262" style="font:500 14px 'Inter','Segoe UI',-apple-system,Helvetica,Arial,sans-serif;fill:#8A93A6">one queue of job URLs in, submitted applications out</text>
-  <g transform="translate(28 276)"><rect width="102" height="30" rx="8" fill="#161A24" stroke="#232938"/><text x="51" y="20" text-anchor="middle" style="font:500 14px 'JetBrains Mono','SFMono-Regular',ui-monospace,Menlo,Consolas,monospace;fill:#AEB6C6">LangGraph</text></g><g transform="translate(138 276)"><rect width="110" height="30" rx="8" fill="#161A24" stroke="#232938"/><text x="55" y="20" text-anchor="middle" style="font:500 14px 'JetBrains Mono','SFMono-Regular',ui-monospace,Menlo,Consolas,monospace;fill:#AEB6C6">Playwright</text></g><g transform="translate(256 276)"><rect width="110" height="30" rx="8" fill="#161A24" stroke="#232938"/><text x="55" y="20" text-anchor="middle" style="font:500 14px 'JetBrains Mono','SFMono-Regular',ui-monospace,Menlo,Consolas,monospace;fill:#AEB6C6">SQLAlchemy</text></g><g transform="translate(374 276)"><rect width="76" height="30" rx="8" fill="#161A24" stroke="#232938"/><text x="38" y="20" text-anchor="middle" style="font:500 14px 'JetBrains Mono','SFMono-Regular',ui-monospace,Menlo,Consolas,monospace;fill:#AEB6C6">OpenAI</text></g>
+  <style>
+    .rise{animation:rise .9s ease-out both}
+    .ink{stroke-dasharray:300;stroke-dashoffset:300;animation:draw 1.4s ease .2s forwards}
+    @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+    @keyframes draw{to{stroke-dashoffset:0}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}.ink{stroke-dashoffset:0}}
+  </style>
+  <rect x="1" y="1" width="578" height="268" rx="16" fill="#f4efe6"/>
+  <rect x="1" y="1" width="578" height="268" rx="16" fill="#f4efe6" filter="url(#paper)"/>
+  <rect x="1" y="1" width="578" height="268" rx="16" fill="none" stroke="#1a1a1a" stroke-opacity=".18"/>
+  <text x="546" y="234" text-anchor="end" style="font:700 150px 'Noto Serif CJK JP','Hiragino Mincho ProN','Yu Mincho',serif;fill:#1a1a1a;opacity:.06">動</text>
+  <g class="rise">
+    <text x="30" y="56" style="font:700 31px Georgia,'Times New Roman',serif;fill:#111">Job Application Agent</text>
+    <text x="550" y="54" text-anchor="end" style="font:italic 400 15px Georgia,'Times New Roman',serif;fill:#c1121f">browser automation agent</text>
+    <path class="ink" filter="url(#brush)" d="M30 70 C110 66 190 69 260 64" fill="none" stroke="#c1121f" stroke-width="4" stroke-linecap="round"/>
+    <text x="30" y="108" style="font:400 17.5px Georgia,'Times New Roman',serif;fill:#2f2f2f">Takes a queue of job URLs, tailors the resume,</text><text x="30" y="133" style="font:400 17.5px Georgia,'Times New Roman',serif;fill:#2f2f2f">detects the ATS and fills the form end to end.</text>
+    <text x="30" y="178" style="font:700 30px Georgia,'Times New Roman',serif;fill:#c1121f">0</text><text x="30" y="202" style="font:500 16px Georgia,'Times New Roman',serif;fill:#4f4a42">clicks per application</text><text x="208" y="178" style="font:700 30px Georgia,'Times New Roman',serif;fill:#c1121f">ATS</text><text x="208" y="202" style="font:500 16px Georgia,'Times New Roman',serif;fill:#4f4a42">auto-detected</text><text x="386" y="178" style="font:700 30px Georgia,'Times New Roman',serif;fill:#c1121f">E2E</text><text x="386" y="202" style="font:500 16px Georgia,'Times New Roman',serif;fill:#4f4a42">pipeline</text>
+    <g transform="translate(30 226)"><rect width="105" height="28" rx="14" fill="none" stroke="#1a1a1a" stroke-opacity=".55"/><text x="52" y="19" text-anchor="middle" style="font:500 14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#2b2b2b">LangGraph</text></g>
+    <g transform="translate(143 226)"><rect width="114" height="28" rx="14" fill="none" stroke="#1a1a1a" stroke-opacity=".55"/><text x="57" y="19" text-anchor="middle" style="font:500 14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#2b2b2b">Playwright</text></g>
+    <g transform="translate(265 226)"><rect width="114" height="28" rx="14" fill="none" stroke="#1a1a1a" stroke-opacity=".55"/><text x="57" y="19" text-anchor="middle" style="font:500 14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#2b2b2b">SQLAlchemy</text></g>
+    <g transform="translate(387 226)"><rect width="78" height="28" rx="14" fill="none" stroke="#1a1a1a" stroke-opacity=".55"/><text x="39" y="19" text-anchor="middle" style="font:500 14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#2b2b2b">OpenAI</text></g>
+  </g>
 </svg>
