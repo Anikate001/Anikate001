@@ -1,21 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 64" width="900" height="64" role="img" aria-label="Selected work">
-  
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 54" width="900" height="54" role="img" aria-label="Selected work">
   <defs>
-    <filter id="paper" x="0" y="0" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="n"/>
-      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.30  0 0 0 0.06 0"/>
-      <feComposite in2="SourceGraphic" operator="in"/>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8B5CF6"/><stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity=".9"/>
+      <stop offset=".5" stop-color="#232938"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity=".9"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <filter id="brush" x="-5%" y="-40%" width="110%" height="180%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.04 0.15" numOctaves="3" seed="11" result="t"/>
-      <feDisplacementMap in="SourceGraphic" in2="t" scale="6" xChannelSelector="R" yChannelSelector="G"/>
-    </filter>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#1C2130"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8B5CF6"/><stop offset=".5" stop-color="#22D3EE" stop-opacity=".6"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></linearGradient>
   </defs>
-  <style>.ink{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 1.8s ease forwards}@keyframes draw{to{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.ink{animation:none;stroke-dashoffset:0}}</style>
-  <g transform="translate(4 9) rotate(-4 21 21)">
-    <rect width="42" height="42" rx="6" fill="#c1121f" filter="url(#brush)"/>
-    <text x="21" y="31" text-anchor="middle" style="font:700 26px 'Noto Serif CJK JP','Hiragino Mincho ProN','Yu Mincho',serif;fill:#f4efe6">作</text>
-  </g>
-  <text x="64" y="40" style="font:700 26px Georgia,'Times New Roman',serif;fill:#8a8378">Selected work</text>
-  <path class="ink" filter="url(#brush)" d="M64 54 C300 50 600 54 892 48" fill="none" stroke="#8a8378" stroke-opacity=".55" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="0" y="33" style="font:600 17px 'JetBrains Mono','SFMono-Regular',ui-monospace,Menlo,Consolas,monospace;fill:#8B5CF6">02</text>
+  <text x="38" y="34" style="font:750 25px 'Inter','Segoe UI',-apple-system,Helvetica,Arial,sans-serif;fill:#8B949E;letter-spacing:-.3px">Selected work</text>
+  <rect x="0" y="48" width="900" height="2" rx="1" fill="url(#fade)"/>
 </svg>
