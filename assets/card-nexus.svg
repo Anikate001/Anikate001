@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 270" width="580" height="270" role="img" aria-label="NEXUS: Five LangGraph agents plan, research, write and critique a cited report, with human approval.">
+  
+  <defs>
+    <filter id="paper" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.30  0 0 0 0.06 0"/>
+      <feComposite in2="SourceGraphic" operator="in"/>
+    </filter>
+    <filter id="brush" x="-5%" y="-40%" width="110%" height="180%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04 0.15" numOctaves="3" seed="11" result="t"/>
+      <feDisplacementMap in="SourceGraphic" in2="t" scale="6" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <style>
+    .rise{animation:rise .9s ease-out both}
+    .ink{stroke-dasharray:300;stroke-dashoffset:300;animation:draw 1.4s ease .2s forwards}
+    @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+    @keyframes draw{to{stroke-dashoffset:0}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}.ink{stroke-dashoffset:0}}
+  </style>
+  <rect x="1" y="1" width="578" height="268" rx="16" fill="#f4efe6"/>
+  <rect x="1" y="1" width="578" height="268" rx="16" fill="#f4efe6" filter="url(#paper)"/>
+  <rect x="1" y="1" width="578" height="268" rx="16" fill="none" stroke="#1a1a1a" stroke-opacity=".18"/>
+  <text x="546" y="234" text-anchor="end" style="font:700 150px 'Noto Serif CJK JP','Hiragino Mincho ProN','Yu Mincho',serif;fill:#1a1a1a;opacity:.06">連</text>
+  <g class="rise">
+    <text x="30" y="56" style="font:700 31px Georgia,'Times New Roman',serif;fill:#111">NEXUS</text>
+    <text x="550" y="54" text-anchor="end" style="font:italic 400 15px Georgia,'Times New Roman',serif;fill:#c1121f">multi-agent research</text>
+    <path class="ink" filter="url(#brush)" d="M30 70 C110 66 190 69 260 64" fill="none" stroke="#c1121f" stroke-width="4" stroke-linecap="round"/>
+    <text x="30" y="108" style="font:400 17.5px Georgia,'Times New Roman',serif;fill:#2f2f2f">Five LangGraph agents plan, research, write</text><text x="30" y="133" style="font:400 17.5px Georgia,'Times New Roman',serif;fill:#2f2f2f">and critique a cited report, with human approval.</text>
+    <text x="30" y="178" style="font:700 30px Georgia,'Times New Roman',serif;fill:#c1121f">5</text><text x="30" y="202" style="font:500 16px Georgia,'Times New Roman',serif;fill:#4f4a42">agents</text><text x="208" y="178" style="font:700 30px Georgia,'Times New Roman',serif;fill:#c1121f">≤3</text><text x="208" y="202" style="font:500 16px Georgia,'Times New Roman',serif;fill:#4f4a42">critic revision loops</text><text x="386" y="178" style="font:700 30px Georgia,'Times New Roman',serif;fill:#c1121f">HITL</text><text x="386" y="202" style="font:500 16px Georgia,'Times New Roman',serif;fill:#4f4a42">approval gate</text>
+    <g transform="translate(30 226)"><rect width="105" height="28" rx="14" fill="none" stroke="#1a1a1a" stroke-opacity=".55"/><text x="52" y="19" text-anchor="middle" style="font:500 14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#2b2b2b">LangGraph</text></g>
+    <g transform="translate(143 226)"><rect width="87" height="28" rx="14" fill="none" stroke="#1a1a1a" stroke-opacity=".55"/><text x="44" y="19" text-anchor="middle" style="font:500 14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#2b2b2b">FastAPI</text></g>
+    <g transform="translate(238 226)"><rect width="96" height="28" rx="14" fill="none" stroke="#1a1a1a" stroke-opacity=".55"/><text x="48" y="19" text-anchor="middle" style="font:500 14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#2b2b2b">Postgres</text></g>
+    <g transform="translate(342 226)"><rect width="69" height="28" rx="14" fill="none" stroke="#1a1a1a" stroke-opacity=".55"/><text x="34" y="19" text-anchor="middle" style="font:500 14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#2b2b2b">Redis</text></g>
+    <g transform="translate(419 226)"><rect width="78" height="28" rx="14" fill="none" stroke="#1a1a1a" stroke-opacity=".55"/><text x="39" y="19" text-anchor="middle" style="font:500 14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#2b2b2b">Docker</text></g>
+  </g>
+</svg>
