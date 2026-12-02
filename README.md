@@ -14,7 +14,7 @@
 
 <img src="assets/h-about.svg" width="100%" alt="About me">
 
-- 🏯 **Software Development Engineer at American Chase**, Hyderabad. I build Python data apps and REST APIs and support Salesforce solution design.
+- 🏯 **Software Development Engineer at American Chase**. I build Python data apps and REST APIs and support Salesforce solution design.
 - 🧠 Outside work I build **agentic and generative AI**: multi-agent orchestration, retrieval-augmented generation, and LoRA/QLoRA fine-tuning.
 - 📏 I measure what I ship. Each project below has an evaluation, and the numbers on the cards come from it.
 - 🎓 B.Tech in Computer Science Engineering, **VIT Vellore** (2026).
